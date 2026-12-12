@@ -1,0 +1,7 @@
+*.log
+*.bak
+*_backup*
+stats.txt
+__pycache__/
+assets/icons/*.png
+!assets/icons/.gitkeep
