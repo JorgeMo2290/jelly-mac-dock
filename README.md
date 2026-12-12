@@ -5,9 +5,13 @@ A light glass dock, a working Mac-style menu bar with live FPS/GPU/CPU/temperatu
 a fast Launchpad, Spotlight search, hot corners and an Apple boot/shutdown splash.
 Everything is free, reversible, and built from tools you already can download.
 
-> 📸 Screenshots of the jelly dock, Launchpad, menu bar and boot splash are
-> coming in the v0.1.0 release assets. / Capturas del dock gelatina, Launchpad,
-> barra de menú y pantalla de arranque: en camino con la release v0.1.0.
+![Jelly dock](dock.jpg)
+
+![Launchpad](launchpad.jpg)
+
+![Menu bar with live FPS/GPU/CPU](menubar.jpg)
+
+![Apple boot splash](boot.jpg)
 
 ## ✨ Features
 
